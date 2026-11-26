@@ -15,7 +15,7 @@ panorama_77870464_64EC_7CA6_41D0_C2BE208C10C2.label = wow
 ## Skin
 
 ### Image
-Image_70252355_64DC_74E6_41AC_4954247C5EBA.url = skin/Image_70252355_64DC_74E6_41AC_4954247C5EBA_en.webp
+Image_70252355_64DC_74E6_41AC_4954247C5EBA.url = skin/Image_70252355_64DC_74E6_41AC_4954247C5EBA_en.jpg
 
 ### Multiline Text
 HTMLText_70ADA15C_64E4_34E6_41D1_E45C4D0AD37B.html = <div style="text-align:left; color:#000; "><DIV STYLE="text-align:center;font-size:2.44vmin;"><SPAN STYLE="display:inline-block; letter-spacing:0vmin; white-space:pre-wrap;color:#000000;font-size:2.44vmin;font-family:Arial, Helvetica, sans-serif;">HIGH RESOLUTION PHOTO</SPAN></DIV></div>
