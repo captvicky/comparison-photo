@@ -6,7 +6,7 @@
  "icons": [
   {
    "type": "image/png",
-   "src": "misc/icon150.png",
+   "src": "misc/icon150.webp",
    "sizes": "150x150"
   },
   {
@@ -16,12 +16,12 @@
   },
   {
    "type": "image/png",
-   "src": "misc/icon180.png",
+   "src": "misc/icon180.webp",
    "sizes": "180x180"
   },
   {
    "type": "image/png",
-   "src": "misc/icon192.png",
+   "src": "misc/icon192.webp",
    "sizes": "192x192"
   },
   {
@@ -31,7 +31,7 @@
   },
   {
    "type": "image/png",
-   "src": "misc/icon512.png",
+   "src": "misc/icon512.webp",
    "sizes": "512x512"
   },
   {
